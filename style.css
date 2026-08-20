@@ -369,7 +369,93 @@ body {
   color: #444;
   line-height: 1.45;
 }
+/* Watched TV Shows Section */
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
 
+.tv-card {
+  background: rgba(255, 255, 255, 0.5);
+  border: 1.5px solid #1a1a1a;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 3px 3px 0px #1a1a1a;
+  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.tv-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 6px 6px 0px #1a1a1a;
+}
+
+.tv-badge {
+  align-self: flex-start;
+  background: #1a1a1a;
+  color: #ebe5dc;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+.tv-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  transition: color 0.25s ease;
+}
+
+.tv-desc {
+  font-size: 0.85rem;
+  color: #444;
+  line-height: 1.45;
+  transition: color 0.25s ease;
+}
+
+/* 1. F.R.I.E.N.D.S Hover - Monica's Door Purple & Dot Yellow */
+.tv-card.friends:hover {
+  background: #6a1b9a;
+}
+.tv-card.friends:hover .tv-title,
+.tv-card.friends:hover .tv-desc {
+  color: #ffffff;
+}
+.tv-card.friends:hover .tv-badge {
+  background: #fbc02d;
+  color: #1a1a1a;
+}
+
+/* 2. THE BIG BANG THEORY Hover - Bazinga Red & Science Blue */
+.tv-card.tbbt:hover {
+  background: #c62828;
+}
+.tv-card.tbbt:hover .tv-title,
+.tv-card.tbbt:hover .tv-desc {
+  color: #ffffff;
+}
+.tv-card.tbbt:hover .tv-badge {
+  background: #0288d1;
+  color: #ffffff;
+}
+
+/* 3. HIGH POTENTIAL Hover - Bright Neon Yellow & Crime Magenta */
+.tv-card.high-potential:hover {
+  background: #ffd600;
+}
+.tv-card.high-potential:hover .tv-title,
+.tv-card.high-potential:hover .tv-desc {
+  color: #1a1a1a;
+}
+.tv-card.high-potential:hover .tv-badge {
+  background: #c2185b;
+  color: #ffffff;
+}
 /* Footer Box & Social Buttons */
 .footer-card {
   display: flex;
